@@ -1,0 +1,14 @@
+# Linear Regression Pipeline: Save, Load & Evaluate
+
+End-to-end Machine Learning workflow demonstrating how to build a Scikit-learn Pipeline for Linear Regression, persist the trained model, and evaluate its performance.
+
+## Key Steps Covered
+- Data preprocessing and feature scaling using Scikit-learn `Pipeline`
+- Training a Linear Regression model
+- Saving and loading the trained pipeline (`joblib` / `pickle`)
+- Model evaluation on test data (R², MAE, MSE, RMSE)
+
+## Tech Stack
+- Python
+- NumPy & Pandas
+- Scikit-learn
